@@ -1,3 +1,4 @@
+<img width="1077" height="799" alt="desk" src="https://github.com/user-attachments/assets/ef4fb8b7-5fb5-4eef-ba8c-a83861cb6d67" />
 A project for hackclub advent
 
 This is a desk meant to be a gift towards a person, but im a bit too sappy with gifts so i decided to make it towards hackclub/my coding journey
